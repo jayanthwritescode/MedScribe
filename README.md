@@ -202,8 +202,8 @@ MIT License - Free for hackathon evaluation
 ## 📞 Contact
 
 For questions, partnerships, or demo requests:
-- Email: [jayanthneelaiahgari@gmail.com]
-- LinkedIn: [linkedin.com/in/jayanthneelaiahgari]
+- Email: jayanthneelaiahgari@gmail.com
+- LinkedIn: linkedin.com/in/jayanthneelaiahgari
 
 ---
 
