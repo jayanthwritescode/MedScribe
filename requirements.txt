@@ -1,0 +1,5 @@
+streamlit==1.29.0
+groq==0.4.1
+openai==0.28.1
+audio-recorder-streamlit==0.0.8
+python-dotenv==1.0.0
