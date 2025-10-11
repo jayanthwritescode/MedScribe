@@ -1,3 +1,5 @@
+**Update:** _Was built using Claude for **Anthropic + Accel Dev Day Hackathon 2024** to showcase Sonnet 4.5 and was selected among the top submissions, earning me an invite to their Dev Day Community Showcase event._
+
 # 🏥 MedScribe AI
 
 **AI-Powered Healthcare Documentation Assistant**
